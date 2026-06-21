@@ -1,0 +1,4 @@
+# Continuidade da Sprint 1: a mesma lib de agendamento.
+schedule==1.2.2       # agendador do bot (modo --watch), igual à Sprint 1
+# Opcionais para evolução em produção:
+# psycopg[binary]>=3.1   # migração SQLite -> PostgreSQL/TimescaleDB (Sprint 1 §6.3)
